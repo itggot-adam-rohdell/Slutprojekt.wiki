@@ -1,11 +1,11 @@
 **User:**
 
-| id | name            | mail                    | pwd          | admin_id |
+| id | name            | mail                    | pwd          | admin    |
 |----|-----------------|-------------------------|--------------|----------|
-| 0  | Kappa Kappasson | kappa@keepo.com         | kappa123     | 0        | 
-| 1  | Yusif Yusifsson | yusif@alohasnackbar.com | keepo123     | 1        |
-| 2  | Adam Rondell    | adamrondell@google.com  | josefisking1 | 2        |
-| 3  | Berg Danielsson | bergetdanne@swag.com    | berg123      | 3        |
+| 0  | Kappa Kappasson | kappa@keepo.com         | kappa123     | t        | 
+| 1  | Yusif Yusifsson | yusif@alohasnackbar.com | keepo123     | f        |
+| 2  | Adam Rondell    | adamrondell@google.com  | josefisking1 | f        |
+| 3  | Berg Danielsson | bergetdanne@swag.com    | berg123      | f        |
 
 
 **Info:**
