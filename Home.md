@@ -1,5 +1,7 @@
 
+**ER-Diagram:**
 
+https://drive.google.com/a/itggot.se/file/d/0B68q5RQU3nqLWGNiRWs2WlBHS00/view?usp=sharing
 
 
 
