@@ -10,11 +10,11 @@
 
 **Info:**
 
-| id | title           | text        | date       | user_id |
-|----|-----------------|-------------|------------|---------|
-| 0  | Uppdatering!    | lorem ipsum | 2016-04-20 | 1       |
-| 1  | Välkommen       | lorem ipsum | 2016-03-19 | 1       |
-| 2  | Användarvillkor | lorem ipsum | 2016-09-28 | 2       |
+| id | title           | text        | date                | user_id |
+|----|-----------------|-------------|---------------------|---------|
+| 0  | Uppdatering!    | lorem ipsum | 2016-04-20 21:09:20 | 1       |
+| 1  | Välkommen       | lorem ipsum | 2016-03-19 02:29:01 | 1       |
+| 2  | Användarvillkor | lorem ipsum | 2016-09-28 08:20:29 | 2       |
 
 
 **Session:**
@@ -55,11 +55,11 @@
 
 **Ticket:**
 
-| id | title                | text        | date       | user_id | category_id |
-|----|----------------------|-------------|------------|---------|-------------|
-| 0  | Datorn fungerar inte | lorem ipsum | 2016-04-20 | 1       | 0           |
-| 1  | Datorn startar inte  | lorem ipsum | 2016-02-28 | 0       | 0           |
-| 2  | Kan inte logga in    | lorem ipsum | 2016-06-06 | 2       | 1           |
+| id | title                | text        | date                | user_id | category_id |
+|----|----------------------|-------------|---------------------|---------|-------------|
+| 0  | Datorn fungerar inte | lorem ipsum | 2016-04-20 18:28:08 | 1       | 0           |
+| 1  | Datorn startar inte  | lorem ipsum | 2016-02-28 15:15:28 | 0       | 0           |
+| 2  | Kan inte logga in    | lorem ipsum | 2016-06-06 07:30:29 | 2       | 1           |
 
 
 **Ticket_files:**
