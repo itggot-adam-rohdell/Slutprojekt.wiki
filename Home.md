@@ -1,4 +1,5 @@
 **User:**
+
 | id | name            | mail                    | pwd          | admin_id |
 |----|-----------------|-------------------------|--------------|----------|
 | 0  | Kappa Kappasson | kappa@keepo.com         | kappa123     | 0        | 
@@ -8,6 +9,7 @@
 
 
 **Info:**
+
 | id | title           | text        | date       | user_id |
 |----|-----------------|-------------|------------|---------|
 | 0  | Uppdatering!    | lorem ipsum | 2016-04-20 | 1       |
@@ -16,6 +18,7 @@
 
 
 **Session:**
+
 | id | rack-sess | last_renew          | user_id |
 |----|-----------|---------------------|---------|
 | 0  | ABC       | 2016-04-20 21:40:20 | 1       |
@@ -24,6 +27,7 @@
 
 
 **Category:**
+
 | id | name         |
 |----|--------------|
 | 0  | inloggning   |
@@ -32,6 +36,7 @@
 
 
 **Question:**
+
 | id | title              | text        | category_id |
 |----|--------------------|-------------|-------------|
 | 0  | Kan inte logga in  | lorem ipsum | 0           |
@@ -40,6 +45,7 @@
 
 
 **Question_files:**
+
 | id | hash       | path               |  size   | question_id |
 |----|------------|--------------------|---------|-------------|
 | 0  | 1290310923 | ./q_files/img.jpg  | 12MB    | 1           |
@@ -48,6 +54,7 @@
 
 
 **Ticket:**
+
 | id | title                | text        | date       | user_id | category_id |
 |----|----------------------|-------------|------------|---------|-------------|
 | 0  | Datorn fungerar inte | lorem ipsum | 2016-04-20 | 1       | 0           |
@@ -56,6 +63,7 @@
 
 
 **Ticket_files:**
+
 | id | hash     | path             | size | ticket_id |
 |----|----------|------------------|------|-----------|
 | 0  | 85209121 | .t_files/img.jpg | 12KB | 0         |
